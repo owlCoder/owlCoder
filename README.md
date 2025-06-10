@@ -71,13 +71,7 @@
 </div>
 <br/>
 
-<div align="center">
-    <img loading="lazy" width=396 src="https://github-readme-streak-stats-mnex.vercel.app?user=owlCoder&hide_border=true&date_format=j%20M%5B%20Y%5D&background=0D1117&stroke=6a7fc1&border=6a7fc1&ring=6a7fc1&fire=6a7fc1&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=6a7fc1&sideLabels=6a7fc1&excludeDaysLabel=6a7fc1&dates=FFFFFF" alt="current streak stats" />
-    <img loading="lazy" width=396 src="https://github-readme-stats-mnex.vercel.app/api?username=owlCoder&rank_icon=percentile&show_icons=true&include_all_commits=true&hide_title=true&count_private=true&line_height=29&theme=algolia&title_color=6a7fc1&currStreakLabel=6a7fc1&sideLabels=6a7fc1&icon_color=6a7fc1&bg_color=0D1117&text_color=FFFFFF&border_color=61dafb&hide_border=true&include_all_commits=true" alt="github stats" />
-</div>
-<br/>
-<br/>
-<img loading="lazy" src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=21&duration=1&pause=1&color=6a7fc1&center=true&vCenter=true&repeat=false&width=200&height=61&lines=WORK EXPERIENCE" alt="work experience" />
+<img loading="lazy" src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=21&duration=1&pause=1&color=6a7fc1&center=true&vCenter=true&repeat=false&width=200&height=61&lines=WORK+EXPERIENCE" alt="work experience" />
 <table>
     <thead>
         <tr>
@@ -120,7 +114,7 @@ management.</p>
     </tbody>
 </table>
 <br/>
-<img loading="lazy" src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=21&duration=1&pause=1&color=6a7fc1&center=true&vCenter=true&repeat=false&width=290&height=61&lines=ACADEMIC QUALIFICATION" alt="academic qualification" />
+<img loading="lazy" src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=21&duration=1&pause=1&color=6a7fc1&center=true&vCenter=true&repeat=false&width=290&height=61&lines=ACADEMIC+QUALIFICATION" alt="academic qualification" />
 <table align="center">
     <thead>
         <tr>
