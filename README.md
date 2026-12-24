@@ -1,88 +1,38 @@
-<div align="left">
-  <h1>DANIJEL JOVANOVIC</h1>
-  <h3>Software Engineer</h3>
-  <br/>
-</div>
+# Danijel Jovanović
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/danijelj01" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  &nbsp;
-  <a href="https://www.github.com/owlCoder" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  &nbsp;
-  <a href="mailto:danijel.jovanovic@uns.ac.rs" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
+Software engineer · Teaching Assistant at the [Faculty of Technical Sciences, Novi Sad](https://www.ftn.uns.ac.rs/) · Founder of [Stative Software Solution](https://stative.nl)
 
-<br/>
+[![Website](https://img.shields.io/badge/stative.nl-0a0a0b?style=flat&logo=safari&logoColor=c6ff3d)](https://stative.nl)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danijelj01)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:danijel.jovanovic@uns.ac.rs)
 
-<pre>
-<b>Email :</b> <a href="mailto:danijel.jovanovic@uns.ac.rs">danijel.jovanovic@uns.ac.rs</a>
-<b>GitHub :</b> <a href="https://github.com/owlCoder">github.com/owlCoder</a>
-</pre>
+## Featured projects
 
-<br/>
+| Project | What it is | Built with | Links |
+|---|---|---|---|
+| **Mailbloom** | Private IMAP/SMTP email app for Android. No backend, no ads, no tracking. | Kotlin, Jetpack Compose | [Page](https://stative.nl/mailbloom/) · [Code](https://github.com/owlCoder/mailbloom) |
+| **Kova** | AI coding agent for VS Code that runs on local models and asks before it changes anything. | TypeScript, React | [Page](https://stative.nl/kova/) · [Code](https://github.com/owlCoder/kova) |
+| **GAdapt** | Self-adaptive genetic algorithm library with deterministic per-seed runs and exact evaluation budgets. | Rust | [Code](https://github.com/owlCoder/gadapt) |
+| **Toren IDE** | Local-first desktop IDE for C# and ASP.NET Core. Early preview. | C#, Avalonia | [Page](https://stative.nl/toren-ide/) · [Code](https://github.com/owlCoder/toren-ide) |
 
-## ABOUT ME
+## Products at Stative
 
-<p>
-  Development is a path with many ups and downs. You might have one day where you figure out a tough problem and feel absolutely amazing. But then the very next day, you get stuck on a seemingly easy problem for hours. You end up feeling completely defeated. It’s often hard to see the light at the end of the tunnel.
-</p>
+- **[Fiskorva](https://fiskorva.stative.nl)**: invoicing, e-invoicing and bookkeeping for companies in Serbia.
+- **[Tapiz LMS](https://stative.nl/tapiz-lms/)**: courses, attendance, exams and grading for schools.
+- **[Aura Beats](https://stative.nl/aura-beats/)**: licensed live music channels for venues (beta).
 
-<br/>
+## Toolbox
 
-## TOOLS & TECHNOLOGIES
+[![Tools](https://skillicons.dev/icons?i=rust,kotlin,cs,dotnet,ts,react,nextjs,nodejs,python,postgres,mysql,docker,linux,git&perline=7)](https://skillicons.dev)
 
-<div align="center">
-  <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  <img src="https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VSCode">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva">
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
-</div>
+## Experience
 
-<br/>
+| Position | Focus | Period |
+|---|---|---|
+| Software Engineer | Relational database systems, web services and APIs | May 2020 – present |
+| Junior DevOps Engineer | Deployment automation, unit tests and CI/CD | Jan 2020 – Apr 2020 |
+| React Native Developer | Mobile navigation, maps, pickers, push notifications, sign-in and profiles | Apr 2018 – Dec 2019 |
 
-<div align="center">
-  <!-- Main languages & frameworks -->
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,mongodb,tailwind,bootstrap" />
-  <br/>
-  <!-- Additional tools -->
-  <img src="https://skillicons.dev/icons?i=figma,git,github,vscode,firebase,vercel,markdown" />
-</div>
+## Education
 
-<br/>
-
-## WORK EXPERIENCE
-
-| Summary | Position | Field | Duration |
-|---------|----------|-------|----------|
-| Designing, developing, and maintaining a relational database system for the storage, retrieval, and manipulation of data with web services and APIs. | Software Engineer | Software Development | May 2020 - Present |
-| Supporting the development and operation of software applications, automating processes, and ensuring seamless deployment, writing and executing unit tests, automating builds and deployments with CI/CD tools. | Junior DevOps Engineer | DevOps Engineering | Jan 2020 - Apr 2020 |
-| Design and development of various components such as tab bars, map view, image picker, date picker, push notifications, sign-in/out features, profile management. | React Native Developer | Mobile Development | Apr 2018 - Dec 2019 |
-
-<br/>
-
-## ACADEMIC QUALIFICATION
-
-| Qualification | Major | Institute | Result | Passing Year |
-|---------------|-------|-----------|--------|---------------|
-| Bachelor with Honours in Electrical and Computer Engineering (B.Elec.Comp.Eng.) | Computer Science & Engineering | <a href="https://www.ftn.uns.ac.rs/" target="_blank" rel="noopener noreferrer">Faculty of Technical Sciences, University of Novi Sad</a> | 9.62 | 2024 |
-
-<br/>
-
-## SKILLS
-
-| Category | Technologies |
-|----------|--------------|
-| Frontend | React JS, Next JS, Tailwind CSS, Bootstrap |
-| Backend | Node.js, Express.js, MongoDB |
-| DevOps | Git, GitHub |
-| Tools | Figma, Adobe XD, Canva |
-| Mobile | TypeScript, React Native, SASS, LESS, Stripe |
+**Bachelor with Honours in Electrical and Computer Engineering** (Computer Science & Engineering), Faculty of Technical Sciences, University of Novi Sad, 2024. Grade average 9.62.
